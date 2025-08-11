@@ -1,0 +1,14 @@
+requests
+pandas
+numpy
+transformers
+langchain-community
+langchain-openai
+langchain
+langgraph
+openai
+tiktoken
+python-dotenv
+pydantic
+fastapi
+uvicorn
