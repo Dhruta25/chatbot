@@ -28,12 +28,5 @@ graph.add_edge('node1',END)
 
 chatbot = graph.compile(checkpointer = checkpointer)
 
-result = chatbot.invoke(
-    {
-        "messages": [HumanMessage(content="Tell me about yourself")]
-    },
-    config={"configurable": {"thread_id": "test-thread"}}
-)
-print(result)
 
 
